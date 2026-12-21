@@ -162,7 +162,8 @@ def _security_severity(item: Item, llm_sev: str | None) -> str:
 def to_brief_item(item: Item, llm: LLMItem | None) -> BriefItem:
     """Build the stored item. URLs/sources always come from the input, never from the model."""
     is_sec = item.section == "security"
-    heuristic_cat = ("exploited" if item.kev else "vulnerability" if item.cve_id else "other") if is_sec else "other"
+    heuristic_cat = ("exploited" if item.kev else "vulnerability" if item.cve_id else "other") if is_sec else (
+        "research" if "arxiv.org" in item.url else "other")
     return BriefItem(
         id=item.id, title=item.title, url=item.url, published_at=iso(item.published_at), section=item.section,
         sources=[{"name": l.name, "url": l.url} for l in item.links], snippet=item.snippet[:400],
