@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Daily Brief · AI &amp; Security</title>
+  <meta name="description" content="Automated daily briefing of AI news and security news, ranked and summarized.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap bar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <h1>Daily Brief</h1>
+      </div>
+      <nav class="dates" aria-label="Choose day">
+        <button type="button" id="prev" class="icon-btn" aria-label="Previous (older) day">‹</button>
+        <label class="sr-only" for="date">Date</label>
+        <select id="date" disabled><option>Loading…</option></select>
+        <button type="button" id="next" class="icon-btn" aria-label="Next (newer) day">›</button>
+      </nav>
+      <p class="gen" id="generated"></p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div id="banner" role="status"></div>
+
+    <section id="picks-section" aria-labelledby="picks-h" hidden>
+      <h2 id="picks-h" class="section-h">Top picks today</h2>
+      <ol class="picks" id="picks"></ol>
+    </section>
+
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="Section">
+        <button type="button" role="tab" id="tab-ai" aria-controls="panel" aria-selected="true" data-tab="ai">AI News <span class="count" id="n-ai"></span></button>
+        <button type="button" role="tab" id="tab-security" aria-controls="panel" aria-selected="false" tabindex="-1" data-tab="security">Security <span class="count" id="n-security"></span></button>
+      </div>
+
+      <div class="filters">
+        <div class="search">
+          <label class="sr-only" for="q">Search items</label>
+          <input id="q" type="search" placeholder="Search titles and summaries…" autocomplete="off">
+        </div>
+        <div class="chipset" id="chips-cat" role="group" aria-label="Filter by category"></div>
+        <div class="chipset" id="chips-sev" role="group" aria-label="Filter by severity" hidden></div>
+        <label class="toggle" id="kev-wrap" hidden><input type="checkbox" id="kev"> <span>Actively exploited only</span></label>
+        <label class="sort"><span class="sr-only">Sort by</span>
+          <select id="sort"><option value="relevance">Most relevant</option><option value="newest">Newest first</option></select>
+        </label>
+      </div>
+    </div>
+
+    <section id="panel" role="tabpanel" aria-labelledby="tab-ai" tabindex="-1">
+      <div id="overview" class="overview" hidden></div>
+      <p id="results" class="results" aria-live="polite"></p>
+      <ul id="list" class="list"></ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Generated automatically each day from public sources. Summaries are machine-written from titles and snippets, so check the original before acting on anything.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
