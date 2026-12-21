@@ -1,0 +1,144 @@
+# Sources, keywords and limits. Secrets live in env vars (see .env.example).
+window_hours: 24
+user_agent: "daily-ai-brief/0.1 (+https://github.com/; personal news digest bot)"
+http:
+  timeout: 20
+  retries: 3
+  backoff: 1.5
+
+limits:
+  ai_items_to_llm: 80
+  security_items_to_llm: 60
+  top_picks: 5
+
+llm:
+  max_tokens: 8000
+  summary_snippet_chars: 400
+  chunk_size: 80            # items per LLM call; Groq users may want ~30
+  sleep_between_calls: 0    # seconds; raise for Groq free tier
+
+sources:
+  ai:
+    openai:
+      enabled: true
+      kind: rss
+      name: OpenAI
+      url: https://openai.com/news/rss.xml
+    anthropic:
+      enabled: true
+      kind: scrape_anthropic     # no RSS feed exists (404), scrape /news
+      name: Anthropic
+      url: https://www.anthropic.com/news
+    deepmind:
+      enabled: true
+      kind: rss
+      name: Google DeepMind
+      url: https://deepmind.google/blog/rss.xml
+    meta_ai:
+      enabled: true
+      kind: scrape_meta          # /blog/rss/ returns HTML, scrape /blog
+      name: Meta AI
+      url: https://ai.meta.com/blog/
+    huggingface_blog:
+      enabled: true
+      kind: rss
+      name: Hugging Face
+      url: https://huggingface.co/blog/feed.xml
+    hackernews:
+      enabled: true
+      kind: hackernews
+      name: Hacker News
+      top_n: 150
+      min_score: 50
+    arxiv:
+      enabled: true
+      kind: arxiv
+      name: arXiv
+      categories: [cs.AI, cs.LG]
+      max_results: 300
+    hf_papers:
+      enabled: true
+      kind: hf_papers
+      name: HF Daily Papers
+      min_upvotes: 5
+    reddit_ml:
+      enabled: true              # often blocked from cloud IPs; failure is only a warning
+      kind: reddit
+      name: r/MachineLearning
+      subreddit: MachineLearning
+      min_score: 50
+      optional: true
+  security:
+    nvd:
+      enabled: true
+      kind: nvd
+      name: NVD
+      min_cvss: 7.0
+    cisa_kev:
+      enabled: true
+      kind: cisa_kev
+      name: CISA KEV
+    github_advisories:
+      enabled: true
+      kind: github_advisories
+      name: GitHub Advisories
+      min_severity: high         # low|medium|high|critical
+    bleepingcomputer:
+      enabled: true
+      kind: rss
+      name: BleepingComputer
+      url: https://www.bleepingcomputer.com/feed/
+    thehackernews:
+      enabled: true
+      kind: rss
+      name: The Hacker News
+      url: https://feeds.feedburner.com/TheHackersNews
+
+filters:
+  # Applied to sources marked as "noisy" (HN, arXiv, Reddit, HF papers). Lab blogs bypass this.
+  ai_keywords:
+    - ai
+    - llm
+    - gpt
+    - openai
+    - anthropic
+    - claude
+    - gemini
+    - deepmind
+    - mistral
+    - llama
+    - transformer
+    - neural
+    - machine learning
+    - deep learning
+    - diffusion
+    - language model
+    - reasoning
+    - agent
+    - rlhf
+    - fine-tun
+    - multimodal
+    - benchmark
+    - chatbot
+    - copilot
+    - nvidia
+    - inference
+    - embedding
+    - reinforcement learning
+  arxiv_keywords:
+    - large language model
+    - llm
+    - language model
+    - reasoning
+    - agent
+    - diffusion
+    - multimodal
+    - alignment
+    - reinforcement learning
+    - transformer
+    - benchmark
+    - retrieval
+    - fine-tun
+    - vision-language
+  arxiv_max_items: 30
+  dedupe_title_threshold: 88
