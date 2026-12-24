@@ -1,0 +1,2620 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T08:21:03Z",
+ "window_start": "2026-12-23T08:20:57Z",
+ "window_end": "2026-12-24T08:20:57Z",
+ "provider": null,
+ "model": null,
+ "source_status": {
+  "openai": {
+   "name": "OpenAI",
+   "section": "ai",
+   "ok": true,
+   "count": 1492,
+   "optional": false
+  },
+  "anthropic": {
+   "name": "Anthropic",
+   "section": "ai",
+   "ok": true,
+   "count": 21,
+   "optional": false
+  },
+  "deepmind": {
+   "name": "Google DeepMind",
+   "section": "ai",
+   "ok": true,
+   "count": 100,
+   "optional": false
+  },
+  "meta_ai": {
+   "name": "Meta AI",
+   "section": "ai",
+   "ok": true,
+   "count": 9,
+   "optional": false
+  },
+  "huggingface_blog": {
+   "name": "Hugging Face",
+   "section": "ai",
+   "ok": true,
+   "count": 100,
+   "optional": false
+  },
+  "hackernews": {
+   "name": "Hacker News",
+   "section": "ai",
+   "ok": true,
+   "count": 115,
+   "optional": false
+  },
+  "arxiv": {
+   "name": "arXiv",
+   "section": "ai",
+   "ok": true,
+   "count": 227,
+   "optional": false
+  },
+  "hf_papers": {
+   "name": "HF Daily Papers",
+   "section": "ai",
+   "ok": true,
+   "count": 26,
+   "optional": false
+  },
+  "reddit_ml": {
+   "name": "r/MachineLearning",
+   "section": "ai",
+   "ok": false,
+   "count": 0,
+   "optional": true,
+   "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?t=day&limit=50"
+  },
+  "nvd": {
+   "name": "NVD",
+   "section": "security",
+   "ok": true,
+   "count": 1263,
+   "optional": false
+  },
+  "cisa_kev": {
+   "name": "CISA KEV",
+   "section": "security",
+   "ok": true,
+   "count": 4,
+   "optional": false
+  },
+  "github_advisories": {
+   "name": "GitHub Advisories",
+   "section": "security",
+   "ok": true,
+   "count": 3,
+   "optional": false
+  },
+  "bleepingcomputer": {
+   "name": "BleepingComputer",
+   "section": "security",
+   "ok": true,
+   "count": 15,
+   "optional": false
+  },
+  "thehackernews": {
+   "name": "The Hacker News",
+   "section": "security",
+   "ok": true,
+   "count": 50,
+   "optional": false
+  },
+  "llm": {
+   "name": "LLM summaries",
+   "section": "all",
+   "ok": false,
+   "count": 0,
+   "optional": false,
+   "error": "LLM_PROVIDER is not set (use 'bedrock' or 'groq'), or run with --no-llm"
+  }
+ },
+ "ai": {
+  "overview": "",
+  "top_picks": [
+   "2e81f23ff368",
+   "a2b4d40c2b16",
+   "6c91f7592eaf",
+   "caf11fb46704",
+   "accfebce9b94"
+  ],
+  "items": [
+   {
+    "id": "2e81f23ff368",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "published_at": "2026-12-23T17:46:50Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51026332"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 425
+   },
+   {
+    "id": "a2b4d40c2b16",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "published_at": "2026-12-23T19:26:21Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51027707"
+     }
+    ],
+    "snippet": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryp",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 528
+   },
+   {
+    "id": "6c91f7592eaf",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "published_at": "2026-12-23T23:51:07Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://devin.ai/blog/neon-vs-opus"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51030851"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 301
+   },
+   {
+    "id": "caf11fb46704",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "published_at": "2026-12-23T13:43:24Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://github.com/erfanzar/inferrex"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51022963"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 317
+   },
+   {
+    "id": "accfebce9b94",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "published_at": "2026-12-23T08:57:45Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51020354"
+     }
+    ],
+    "snippet": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything ",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 524
+   },
+   {
+    "id": "a768abdb72be",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "published_at": "2026-12-24T06:01:58Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51033885"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 178
+   },
+   {
+    "id": "3ac06279d1ef",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "published_at": "2026-12-23T19:56:25Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51028083"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 161
+   },
+   {
+    "id": "d284682679f5",
+    "title": "The great AI freakout is coming",
+    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+    "published_at": "2026-12-23T13:24:42Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51022760"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 196
+   },
+   {
+    "id": "8d4483d5f38e",
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "published_at": "2026-12-24T05:23:39Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51033607"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 87
+   },
+   {
+    "id": "de4fc503b115",
+    "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "published_at": "2026-12-24T00:49:37Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51031390"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 93
+   },
+   {
+    "id": "cd8a3e583269",
+    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+    "published_at": "2026-12-23T14:17:17Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51023360"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 97
+   },
+   {
+    "id": "519b2e2b6df6",
+    "title": "Inference engineering for decision models",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "published_at": "2026-12-23T17:15:15Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51025904"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 106
+   },
+   {
+    "id": "dfab52972b91",
+    "title": "Making sense of Anthropic's crypto dump",
+    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+    "published_at": "2026-12-23T12:58:14Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51022452"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 117
+   },
+   {
+    "id": "6f8dc34198ac",
+    "title": "A harness for evaluating coding agents that build surrogate models",
+    "url": "https://arxiv.org/abs/2612.39727v1",
+    "published_at": "2026-12-23T18:47:43Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39727v1"
+     }
+    ],
+    "snippet": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with c",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "373d1a70f3a7",
+    "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+    "url": "https://arxiv.org/abs/2612.39601v1",
+    "published_at": "2026-12-23T17:45:10Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39601v1"
+     }
+    ],
+    "snippet": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementa",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "bcec1e2e134f",
+    "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+    "url": "https://arxiv.org/abs/2612.39531v1",
+    "published_at": "2026-12-23T17:13:50Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39531v1"
+     }
+    ],
+    "snippet": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and bidirectional verification. We introduce ChromaMirror-Hub + CycleARC",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "b09a27de8a9e",
+    "title": "Show HN: Cubicles",
+    "url": "https://karimmaassen.com/cubicles/",
+    "published_at": "2026-12-23T11:58:33Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://karimmaassen.com/cubicles/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51021826"
+     }
+    ],
+    "snippet": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 52
+   },
+   {
+    "id": "e9967235c586",
+    "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "url": "https://arxiv.org/abs/2612.39025v1",
+    "published_at": "2026-12-23T12:48:38Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39025v1"
+     }
+    ],
+    "snippet": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "1c807333cdc3",
+    "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design",
+    "url": "https://arxiv.org/abs/2612.39015v1",
+    "published_at": "2026-12-23T12:44:42Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39015v1"
+     }
+    ],
+    "snippet": "Large language models (LLMs) can propose molecules, but it is unclear whether they can optimize several quantum-chemical properties at once when data are scarce and evaluations costly. We examine this for molecular solar thermal energy storage, where photoswitches must balance competing properties. In our Fusion of Molecular Experts (FoME) framework, one LLM per property generates azobenzene-based",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "1808331f455b",
+    "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+    "url": "https://arxiv.org/abs/2612.39217v1",
+    "published_at": "2026-12-23T14:40:28Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39217v1"
+     }
+    ],
+    "snippet": "The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating extensive resources can be difficult and time-consuming. This highlights the need for tools that support efficient engagement with biomedical knowledge. This study presents BioBot, an AI-driven interactive companion for self-directed, evidence-based biomedical learning. BioBot combi",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "ac5b15033dde",
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "url": "https://arxiv.org/abs/2612.38990v1",
+    "published_at": "2026-12-23T12:29:43Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38990v1"
+     }
+    ],
+    "snippet": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm ",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "89063081766c",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "url": "https://arxiv.org/abs/2612.38897v1",
+    "published_at": "2026-12-23T11:42:28Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38897v1"
+     }
+    ],
+    "snippet": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal m",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "dfbdbb273d94",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "url": "https://arxiv.org/abs/2612.39741v1",
+    "published_at": "2026-12-23T18:53:21Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39741v1"
+     }
+    ],
+    "snippet": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are esp",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "8f8a8e3b2ccb",
+    "title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
+    "url": "https://arxiv.org/abs/2612.38891v1",
+    "published_at": "2026-12-23T11:38:15Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38891v1"
+     }
+    ],
+    "snippet": "Integrating Variational Quantum Circuits (VQCs) into classical neural networks offers theoretical expressivity advantages but is severely constrained by the dimensional bottlenecks of noisy intermediate-scale quantum (NISQ) devices. Scaling qubits to match standard Transformer embedding dimensions creates intractable computational overhead. In this paper, we systematically evaluate VQC substitutio",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "011b6b8088a7",
+    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "url": "https://arxiv.org/abs/2612.39723v1",
+    "published_at": "2026-12-23T18:46:32Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39723v1"
+     }
+    ],
+    "snippet": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marl",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "940165793bde",
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "url": "https://arxiv.org/abs/2612.39703v1",
+    "published_at": "2026-12-23T18:36:21Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39703v1"
+     }
+    ],
+    "snippet": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarit",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "cba8da7cafae",
+    "title": "Tell HN: You can't use Claude to improve your SaaS security",
+    "url": "https://news.ycombinator.com/item?id=51028412",
+    "published_at": "2026-12-23T20:23:53Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51028412"
+     }
+    ],
+    "snippet": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate coding and cybersecurity tasks. Send feedback or learn more. Details: cybersecurity safeguards\" I asked it to make sure my signup and signin process is bullet pro",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 50
+   },
+   {
+    "id": "13b4b80f3b4d",
+    "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.39602v1",
+    "published_at": "2026-12-23T17:46:12Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39602v1"
+     }
+    ],
+    "snippet": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT). Moreover, prior studies report substantially different b",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "1ed9ae678374",
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "url": "https://arxiv.org/abs/2612.39594v1",
+    "published_at": "2026-12-23T17:41:03Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39594v1"
+     }
+    ],
+    "snippet": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how t",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "ba5d428baa1b",
+    "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+    "url": "https://arxiv.org/abs/2612.39523v1",
+    "published_at": "2026-12-23T17:07:09Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39523v1"
+     }
+    ],
+    "snippet": "Advances in multilingual language models have considerably expanded the range of languages and tasks addressed by natural language processing (NLP) technologies. However, the unequal representation of languages in NLP research and AI development continues to limit the extent to which these advances benefit low-resource languages. This paper presents a comprehensive empirical assessment of contempo",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "4b8400298f39",
+    "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+    "url": "https://arxiv.org/abs/2612.39510v1",
+    "published_at": "2026-12-23T17:00:55Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39510v1"
+     }
+    ],
+    "snippet": "Verifiers are essential for scaling autonomous agents through reinforcement learning, test-time scaling, data synthesis, and evaluation, yet manually authoring them across open-ended environments does not scale. Generating verifiers without ground truth poses two coupled challenges: grounding proposed verifiers for soundness and expanding coverage to catch hidden failure modes. We formulate verifi",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "1647c049d7e6",
+    "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+    "url": "https://arxiv.org/abs/2612.39477v1",
+    "published_at": "2026-12-23T16:38:29Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39477v1"
+     }
+    ],
+    "snippet": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "e5ae1ed5fcc2",
+    "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+    "url": "https://arxiv.org/abs/2612.39379v1",
+    "published_at": "2026-12-23T15:46:50Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39379v1"
+     }
+    ],
+    "snippet": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-s",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "f8f358f2fe3d",
+    "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+    "url": "https://arxiv.org/abs/2612.39366v1",
+    "published_at": "2026-12-23T15:40:10Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39366v1"
+     }
+    ],
+    "snippet": "Users rarely name the tool they need. They write \"take the hat off my cat,\" not \"run object removal.\" An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer directly, for instance from an attached image, video, or audio file. We call this tool-grounded intent classification. Real tool lists make it h",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "a1062af00e37",
+    "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+    "url": "https://arxiv.org/abs/2612.39364v1",
+    "published_at": "2026-12-23T15:38:14Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39364v1"
+     }
+    ],
+    "snippet": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-ra",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "a95813f13ff1",
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "url": "https://arxiv.org/abs/2612.39352v1",
+    "published_at": "2026-12-23T15:31:48Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39352v1"
+     }
+    ],
+    "snippet": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "7ef323742ca3",
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "url": "https://arxiv.org/abs/2612.39241v1",
+    "published_at": "2026-12-23T14:50:35Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39241v1"
+     }
+    ],
+    "snippet": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "57836631697c",
+    "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+    "url": "https://arxiv.org/abs/2612.39236v1",
+    "published_at": "2026-12-23T14:49:20Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39236v1"
+     }
+    ],
+    "snippet": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project's documents, code and data, run scienti",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "809058475fce",
+    "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
+    "url": "https://arxiv.org/abs/2612.39196v1",
+    "published_at": "2026-12-23T14:26:09Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39196v1"
+     }
+    ],
+    "snippet": "Recent methods for few-shot adaptation of biomedical vision-language models (VLMs) add prompts, prototype learners or adapters to the model. These additions complicate training and, in some methods, inference as well, often unnecessarily. We propose ConWise-FT, a new few-shot adaptation method that fine-tunes only the image projection layer of BiomedCLIP and adds no new parameters. It keeps the im",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "59a50199eaf6",
+    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+    "url": "https://arxiv.org/abs/2612.39179v1",
+    "published_at": "2026-12-23T14:19:59Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39179v1"
+     }
+    ],
+    "snippet": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We p",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "ad27c414b519",
+    "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+    "url": "https://arxiv.org/abs/2612.39085v1",
+    "published_at": "2026-12-23T13:28:24Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39085v1"
+     }
+    ],
+    "snippet": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forge",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "37c92dde0360",
+    "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+    "url": "https://arxiv.org/abs/2612.39062v1",
+    "published_at": "2026-12-23T13:13:09Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39062v1"
+     }
+    ],
+    "snippet": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a r",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "6ba8d5c1513b",
+    "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.39056v1",
+    "published_at": "2026-12-23T13:11:35Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39056v1"
+     }
+    ],
+    "snippet": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand ",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "1ee8dda049b1",
+    "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
+    "url": "https://arxiv.org/abs/2612.39045v1",
+    "published_at": "2026-12-23T13:01:14Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39045v1"
+     }
+    ],
+    "snippet": "Combining specialised perceptual models with generative vision-language models (VLMs) can exploit complementary visual capabilities. However, difficulty for one model does not necessarily indicate that another can provide a useful or cost-effective alternative. We analyse heterogeneous fusion through a common correction-breakage framework that separates complementary competence, harmful overrides ",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   },
+   {
+    "id": "c8f46847589d",
+    "title": "Answer Graders in LLM Math Reasoning Repositories",
+    "url": "https://arxiv.org/abs/2612.39009v1",
+    "published_at": "2026-12-23T12:43:04Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39009v1"
+     }
+    ],
+    "snippet": "Research on mathematical reasoning with large language models (LLMs) depends on answer graders: small programs that decide whether a model answer matches the reference answer. These programs are often copied from one repository to another. This paper studies 57 popular repositories; grader files are found in 25 of them. Copies are rarely edited after they are added, and 12 of the 25 repositories c",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": null
+   }
+  ]
+ },
+ "security": {
+  "overview": "",
+  "top_picks": [
+   "2a20004da432",
+   "5cbba082294e",
+   "4cb3b36621e7",
+   "8ff3fb6a3268",
+   "c31b03f09df5"
+  ],
+  "items": [
+   {
+    "id": "2a20004da432",
+    "title": "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+    "published_at": "2026-12-23T00:00:00Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615"
+     },
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+     }
+    ],
+    "snippet": "Six Apart Movable Type: Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+    "summary": "",
+    "category": "exploited",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-125615",
+    "kev": true,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "5cbba082294e",
+    "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+    "published_at": "2026-12-23T00:00:00Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441"
+     },
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+     }
+    ],
+    "snippet": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "summary": "",
+    "category": "exploited",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-156441",
+    "kev": true,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "4cb3b36621e7",
+    "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+    "published_at": "2026-12-23T00:00:00Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442"
+     },
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+     }
+    ],
+    "snippet": "Quantum CatDV: Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+    "summary": "",
+    "category": "exploited",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-156442",
+    "kev": true,
+    "cvss": 7.7,
+    "score": null
+   },
+   {
+    "id": "8ff3fb6a3268",
+    "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+    "published_at": "2026-12-23T00:00:00Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980"
+     },
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+     }
+    ],
+    "snippet": "Six Apart Movable Type: Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+    "summary": "",
+    "category": "exploited",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-144980",
+    "kev": true,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "c31b03f09df5",
+    "title": "CVE-2026-159152: facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+    "published_at": "2026-12-24T00:19:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+     }
+    ],
+    "snippet": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private key and gain root on managed servers as fm_user.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159152",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "af7929b26a9e",
+    "title": "CVE-2026-159194: Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_r…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194",
+    "published_at": "2026-12-24T01:18:07Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194"
+     }
+    ],
+    "snippet": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159194",
+    "kev": false,
+    "cvss": 9.9,
+    "score": null
+   },
+   {
+    "id": "f56e92e4b397",
+    "title": "CVE-2026-159263: LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159263",
+    "published_at": "2026-12-24T08:19:33Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159263"
+     }
+    ],
+    "snippet": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned on the absence of a user-supplied proxy: the private-IP check is skipped entirely whenever a proxy object is present in ",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159263",
+    "kev": false,
+    "cvss": 9.2,
+    "score": null
+   },
+   {
+    "id": "4d6ea64c277e",
+    "title": "CVE-2026-154786: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting i…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154786",
+    "published_at": "2026-12-24T01:18:05Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154786"
+     }
+    ],
+    "snippet": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can esca",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-154786",
+    "kev": false,
+    "cvss": 9.6,
+    "score": null
+   },
+   {
+    "id": "5b731c75fce1",
+    "title": "CVE-2026-158912: A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) c…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912",
+    "published_at": "2026-12-23T16:19:50Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912"
+     }
+    ],
+    "snippet": "A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the ",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158912",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "2ba350532831",
+    "title": "CVE-2026-158921: A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab C…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
+    "published_at": "2026-12-23T16:19:50Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921"
+     }
+    ],
+    "snippet": "A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulner",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158921",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "5c817e7b6c51",
+    "title": "CVE-2026-158923: A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158923",
+    "published_at": "2026-12-23T16:19:50Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158923"
+     }
+    ],
+    "snippet": "A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to improper certificate validation. A successful exploit of this vulnerability could allow an atta",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158923",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "3918bae4cef0",
+    "title": "CVE-2026-158191: A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191",
+    "published_at": "2026-12-23T17:18:14Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191"
+     }
+    ],
+    "snippet": "A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in their own namespace. Peerpods This gives tenants the ability to delete custom PeerPods that name an arbitrary cloud instance ID and cause the operator to terminate that VM using the cluster's cloud credentials, regardless of VM ownership",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158191",
+    "kev": false,
+    "cvss": 9.9,
+    "score": null
+   },
+   {
+    "id": "c1ea12df9c75",
+    "title": "CVE-2026-159138: Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138",
+    "published_at": "2026-12-24T00:19:17Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138"
+     }
+    ],
+    "snippet": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELECT clause to read data from any table the database connection can access.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159138",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "36b0b1a2f9cb",
+    "title": "CVE-2026-159153: Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153",
+    "published_at": "2026-12-24T00:19:21Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153"
+     }
+    ],
+    "snippet": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens on /execute with shell.exec to run commands.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159153",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "bfd3fba4e51f",
+    "title": "CVE-2026-159159: libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest pat…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159",
+    "published_at": "2026-12-24T00:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159"
+     }
+    ],
+    "snippet": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159159",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "908a9502cc56",
+    "title": "CVE-2026-159160: Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthen…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
+    "published_at": "2026-12-24T00:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160"
+     }
+    ],
+    "snippet": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() and stripBaseFromPath() validate as a public operation, while the root router dispatches them to authe",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159160",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "5fdad7258f81",
+    "title": "CVE-2026-159174: Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /dele…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174",
+    "published_at": "2026-12-24T00:19:25Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174"
+     }
+    ],
+    "snippet": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite, delete or rename server-accessible files.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159174",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "e809b3217e10",
+    "title": "CVE-2026-102883: esm.sh is a no-build content delivery network (CDN) for web development. In versions 137_4 and earlier, when…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102883",
+    "published_at": "2026-12-24T01:18:02Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102883"
+     }
+    ],
+    "snippet": "esm.sh is a no-build content delivery network (CDN) for web development. In versions 137_4 and earlier, when esm.sh builds a malicious npm package, its JSON-module resolver can use an unchecked package entry path to read outside the package directory. The server can return readable JSON files in the generated module, disclosing host data such as configuration secrets if present. The vulnerable bra",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-102883",
+    "kev": false,
+    "cvss": 9.2,
+    "score": null
+   },
+   {
+    "id": "44a565b6f7e6",
+    "title": "CVE-2026-158924: A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video Conferencin…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158924",
+    "published_at": "2026-12-23T16:19:50Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158924"
+     }
+    ],
+    "snippet": "A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands an",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158924",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "1273d6d0bf59",
+    "title": "CVE-2026-17205: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205",
+    "published_at": "2026-12-23T16:19:51Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205"
+     }
+    ],
+    "snippet": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-17205",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "5eb48ec4d4fe",
+    "title": "CVE-2026-125351: IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
+    "published_at": "2026-12-23T16:19:38Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351"
+     }
+    ],
+    "snippet": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-125351",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "d27138fc78c5",
+    "title": "CVE-2026-14284: A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution w…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14284",
+    "published_at": "2026-12-23T14:19:28Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14284"
+     }
+    ],
+    "snippet": "A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the 'module' key is routed to a legacy deserializer, which fails to enforce safe-mode protections. This results in th",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-14284",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "b0ddad7a5535",
+    "title": "CVE-2026-19235: Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19235",
+    "published_at": "2026-12-23T14:19:45Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19235"
+     }
+    ],
+    "snippet": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection. This issue affects Kargo CRM: from 03.045 before 04.0268.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-19235",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "fd87c20a388f",
+    "title": "CVE-2026-155832: NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerabi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832",
+    "published_at": "2026-12-23T21:18:40Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832"
+     }
+    ],
+    "snippet": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the de",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-155832",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "45540c8dcdb5",
+    "title": "CVE-2026-159120: A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credenti…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159120",
+    "published_at": "2026-12-23T22:19:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159120"
+     }
+    ],
+    "snippet": "A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and ga",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159120",
+    "kev": false,
+    "cvss": 9.2,
+    "score": null
+   },
+   {
+    "id": "ff702a0b7d7e",
+    "title": "CVE-2026-155723: IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin priv…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723",
+    "published_at": "2026-12-23T22:19:19Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
+     }
+    ],
+    "snippet": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-155723",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "7cc040a90a7d",
+    "title": "CVE-2026-155818: Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
+    "published_at": "2026-12-23T19:18:10Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
+     }
+    ],
+    "snippet": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a request that fails access token validation, so a crafted macaddr value that injects an awk system() ",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-155818",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "7f78444f4786",
+    "title": "CVE-2026-158987: goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that al…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
+    "published_at": "2026-12-23T18:19:26Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987"
+     }
+    ],
+    "snippet": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs us",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158987",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "17a8ac58152b",
+    "title": "CVE-2026-158539: A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/s…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
+    "published_at": "2026-12-23T17:18:15Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539"
+     }
+    ],
+    "snippet": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158539",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "4c9e396c2bc6",
+    "title": "CVE-2026-158540: A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
+    "published_at": "2026-12-23T17:18:16Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540"
+     }
+    ],
+    "snippet": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158540",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "a26c652ab07b",
+    "title": "CVE-2026-158933: Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.1…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158933",
+    "published_at": "2026-12-23T17:18:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158933"
+     }
+    ],
+    "snippet": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 before 4.14.3 contains a stored cross-site scripting vulnerability in the Next Developer Portal that lets API owners inject scripts via AsciiDoc and Markdown pages passed to bypassSecurityTrustHtml(). Attackers with OWNER rights on a single API can publish a page containing",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158933",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "062d2fab6267",
+    "title": "CVE-2026-19180: Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3.0.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19180",
+    "published_at": "2026-12-23T15:18:58Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19180"
+     }
+    ],
+    "snippet": "Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3.0.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-19180",
+    "kev": false,
+    "cvss": 9.4,
+    "score": null
+   },
+   {
+    "id": "349703d19682",
+    "title": "CVE-2026-133008: Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008",
+    "published_at": "2026-12-23T09:18:08Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008"
+     }
+    ],
+    "snippet": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-133008",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "5a33687a56e9",
+    "title": "CVE-2026-154967: Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pr…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154967",
+    "published_at": "2026-12-23T16:19:47Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154967"
+     }
+    ],
+    "snippet": "Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The i",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-154967",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "bf9c14c46920",
+    "title": "CVE-2026-154989: Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytic…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154989",
+    "published_at": "2026-12-23T16:19:47Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154989"
+     }
+    ],
+    "snippet": "Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5 - The search filter of the frontend heatmap view was used in an SQL query without escaping. The view performs no login or permission check and is reachable without a menu item. The issue is fixed in version 3.17.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-154989",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "27ac9b44e49e",
+    "title": "CVE-2026-158537: A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpw…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537",
+    "published_at": "2026-12-23T16:19:49Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537"
+     }
+    ],
+    "snippet": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158537",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "30a586b65541",
+    "title": "CVE-2026-158947: CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and SQLite targe…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158947",
+    "published_at": "2026-12-23T17:18:23Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158947"
+     }
+    ],
+    "snippet": "CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and SQLite target connectors, which quote table, schema and column identifiers without escaping embedded double quotes. Attackers controlling table_name, pg_schema_name or column names passed to table_target(), declare_table_target() or mount_table_target() can close the identifier and run SQL with the con",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158947",
+    "kev": false,
+    "cvss": 9.2,
+    "score": null
+   },
+   {
+    "id": "7dd5ddf45603",
+    "title": "CVE-2026-158986: goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attacker…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158986",
+    "published_at": "2026-12-23T18:19:26Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158986"
+     }
+    ],
+    "snippet": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158986",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "6c2a87118b49",
+    "title": "CVE-2026-158813: Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleA…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813",
+    "published_at": "2026-12-23T15:18:49Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
+     }
+    ],
+    "snippet": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationEnabled to read, modify or delete data, change superUsers, and redirect access logs to write files.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158813",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "aef469c5216e",
+    "title": "CVE-2026-158879: InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that l…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879",
+    "published_at": "2026-12-23T15:18:54Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879"
+     }
+    ],
+    "snippet": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtain a persistent session for the victim's account.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158879",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "609a70fc810e",
+    "title": "CVE-2026-158883: Gravitee API Management through 4.9.42, 4.10.x before 4.10.48, 4.11.x before 4.11.45, 4.12.x before 4.12.39,…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158883",
+    "published_at": "2026-12-23T15:18:55Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158883"
+     }
+    ],
+    "snippet": "Gravitee API Management through 4.9.42, 4.10.x before 4.10.48, 4.11.x before 4.11.45, 4.12.x before 4.12.39, 4.13.x before 4.13.18, and 4.14.x before 4.14.7 contains a stored cross-site scripting vulnerability in application and V2 API descriptions rendered by the legacy Developer Portal. Authenticated users can bypass HtmlSanitizer.sanitize(), whose unSanitizeAllowedChars() restores encoded angle",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158883",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "2d0f66b5da2b",
+    "title": "CVE-2026-158897: tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897",
+    "published_at": "2026-12-23T15:18:57Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897"
+     }
+    ],
+    "snippet": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save, or use dunder attribute chains to evade the AST denylist, and the code runs via exec_module on the host.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158897",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "1d2c8e70a8c4",
+    "title": "CVE-2026-158535: A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impact…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535",
+    "published_at": "2026-12-23T14:19:43Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535"
+     }
+    ],
+    "snippet": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158535",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "6999dec468b1",
+    "title": "CVE-2026-13261: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
+    "published_at": "2026-12-23T16:19:45Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261"
+     }
+    ],
+    "snippet": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-13261",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "ce7ddeeb9a42",
+    "title": "CVE-2026-16820: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16820",
+    "published_at": "2026-12-23T16:19:50Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16820"
+     }
+    ],
+    "snippet": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication and impersonate other users due to improper validation of user-controlled attributes.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-16820",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "1245b329fe4e",
+    "title": "CVE-2026-19495: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19495",
+    "published_at": "2026-12-23T16:19:52Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19495"
+     }
+    ],
+    "snippet": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to forge security tokens due to improper authentication.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-19495",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "a6d5811fbc12",
+    "title": "CVE-2026-158779: Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779",
+    "published_at": "2026-12-23T13:18:26Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
+     }
+    ],
+    "snippet": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of th",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158779",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "d31dad36b649",
+    "title": "CVE-2026-158827: Komodo 2.0.0 before 2.4.0 contains an authentication bypass vulnerability that allows unauthenticated attacke…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158827",
+    "published_at": "2026-12-23T15:18:52Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158827"
+     }
+    ],
+    "snippet": "Komodo 2.0.0 before 2.4.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to act as an API key owner by supplying any X-API-SECRET value. Attackers knowing a key value can call UpdatePassword or CreateApiKey on /auth/manage because the secret, expiry, and enabled state are not verified, enabling account takeover.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158827",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "d02813583cf5",
+    "title": "CVE-2026-16995: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995",
+    "published_at": "2026-12-23T16:19:51Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995"
+     }
+    ],
+    "snippet": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-16995",
+    "kev": false,
+    "cvss": 9.0,
+    "score": null
+   },
+   {
+    "id": "543140ed1500",
+    "title": "CVE-2026-123821: DRIMO CMS provides an alternative method of gaining access to the system. The functionality is executed every…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123821",
+    "published_at": "2026-12-23T12:18:17Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123821"
+     }
+    ],
+    "snippet": "DRIMO CMS provides an alternative method of gaining access to the system. The functionality is executed every time a login attempt fails. It takes the form of a hard-coded login and password that always grant access to the system. A remote unauthenticated attacker who obtains or guesses these credentials can log in, take full control of the system and access all data stored on it. Product is in En",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-123821",
+    "kev": false,
+    "cvss": 9.2,
+    "score": null
+   },
+   {
+    "id": "2c96c6ee2f72",
+    "title": "CVE-2026-159262: The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied 'bypass' field that was passed t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159262",
+    "published_at": "2026-12-24T08:19:33Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159262"
+     }
+    ],
+    "snippet": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied 'bypass' field that was passed through to Playwright's browser context as a list of hosts to access without the configured proxy. Lookyloo's only_global_lookups setting (enabled by default) is intended to prevent capture of URLs pointing to private or internal IP addresses such as 127.0.0.1. However, this validation is sk",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159262",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "8bcb06f269de",
+    "title": "CVE-2026-159231: Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159231",
+    "published_at": "2026-12-24T06:18:07Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159231"
+     }
+    ],
+    "snippet": "Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9 was a separate discovery of this issue.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159231",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "d6985c7acd45",
+    "title": "CVE-2026-107876: NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 on macOS writes the title element of a s…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107876",
+    "published_at": "2026-12-24T08:19:31Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107876"
+     }
+    ],
+    "snippet": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 on macOS writes the title element of a server-supplied JNLP file to a JVM options file without neutralizing line breaks. A malicious server, or an attacker able to modify the JNLP response, can add arbitrary Java Virtual Machine options, which can lead to code execution as the user who launches the connection. Writing the added o",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-107876",
+    "kev": false,
+    "cvss": 8.3,
+    "score": null
+   },
+   {
+    "id": "bf6cef28d6b5",
+    "title": "CVE-2026-154842: A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacke…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154842",
+    "published_at": "2026-12-24T07:17:29Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154842"
+     }
+    ],
+    "snippet": "A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacker to write arbitrary data to folders for which the executing user has permissions.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-154842",
+    "kev": false,
+    "cvss": 8.3,
+    "score": null
+   },
+   {
+    "id": "099eed0f1a69",
+    "title": "CVE-2026-159134: pdf-reader through 2.17.0 contains an inefficient algorithmic complexity vulnerability in text extraction tha…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159134",
+    "published_at": "2026-12-24T00:19:16Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159134"
+     }
+    ],
+    "snippet": "pdf-reader through 2.17.0 contains an inefficient algorithmic complexity vulnerability in text extraction that allows attackers to exhaust CPU by supplying nested form XObjects. Attackers can craft a small PDF where each form XObject draws the next twice, making Page#text perform exponential form walks and hang the application indefinitely.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159134",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "256a721f0fed",
+    "title": "CVE-2026-159139: Dagu before 2.29.0 contains an OS command injection vulnerability in internal/cmn/value/pipeline.go that allo…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159139",
+    "published_at": "2026-12-24T00:19:17Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159139"
+     }
+    ],
+    "snippet": "Dagu before 2.29.0 contains an OS command injection vulnerability in internal/cmn/value/pipeline.go that allows operator-role attackers to execute commands by supplying command substitutions in expanded values. Attackers can pass backticks or $(...) in DAG parameters or step outputs evaluated by params[].eval and preconditions[].eval to run commands as the Dagu process.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159139",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "34578be4fc7e",
+    "title": "CVE-2026-159141: FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass vulnerability in Provider.fetch() that cac…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159141",
+    "published_at": "2026-12-24T00:19:18Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159141"
+     }
+    ],
+    "snippet": "FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass vulnerability in Provider.fetch() that caches SQL user lookups under lowercased usernames without verifying the requested name. On case-sensitive databases like PostgreSQL, attackers can poison the cache with case-variant usernames to lock out accounts or hijack sessions through linked SSO sign-ins.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159141",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "568611c968c2",
+    "title": "CVE-2026-159146: PsiTransfer 2.4.4 before 2.4.7 contains an uncaught exception vulnerability in the bucket archive download ha…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159146",
+    "published_at": "2026-12-24T00:19:19Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159146"
+     }
+    ],
+    "snippet": "PsiTransfer 2.4.4 before 2.4.7 contains an uncaught exception vulnerability in the bucket archive download handler in lib/endpoints.js that allows unauthenticated attackers to crash the server. Attackers can send a rejected tus upload creation request that leaves a database entry, then request the bucket as a zip archive to terminate the server process.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159146",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "6719be3f39db",
+    "title": "CVE-2026-159162: openDCIM 26.01 before 26.02 contains an sql injection vulnerability in PowerDistribution::UpdatePDU() that al…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159162",
+    "published_at": "2026-12-24T00:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159162"
+     }
+    ],
+    "snippet": "openDCIM 26.01 before 26.02 contains an sql injection vulnerability in PowerDistribution::UpdatePDU() that allows authenticated users with write access to inject SQL through the unquoted PanelPole2 property. Attackers can edit a CDU through devices.php to read database contents including administrator API keys and run stacked statements granting themselves site administrator rights.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159162",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "4d2ef7b535f8",
+    "title": "CVE-2026-159169: Directus before 12.8.0 contains a denial of service vulnerability in convertWildcards() that allows attackers…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159169",
+    "published_at": "2026-12-24T00:19:24Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159169"
+     }
+    ],
+    "snippet": "Directus before 12.8.0 contains a denial of service vulnerability in convertWildcards() that allows attackers with collection read access to exhaust memory by supplying a wildcard alias key. Attackers can send a single request combining fields=* with alias[*] to repeatedly re-insert wildcards, exhausting the Node.js heap and crashing the API.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-159169",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   }
+  ]
+ }
+}
