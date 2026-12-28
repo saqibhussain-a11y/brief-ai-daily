@@ -1,0 +1,1818 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T09:24:18Z",
+ "window_start": "2026-12-27T09:24:13Z",
+ "window_end": "2026-12-28T09:24:13Z",
+ "provider": null,
+ "model": null,
+ "source_status": {
+  "openai": {
+   "name": "OpenAI",
+   "section": "ai",
+   "ok": true,
+   "count": 1492,
+   "optional": false
+  },
+  "anthropic": {
+   "name": "Anthropic",
+   "section": "ai",
+   "ok": true,
+   "count": 21,
+   "optional": false
+  },
+  "deepmind": {
+   "name": "Google DeepMind",
+   "section": "ai",
+   "ok": true,
+   "count": 100,
+   "optional": false
+  },
+  "meta_ai": {
+   "name": "Meta AI",
+   "section": "ai",
+   "ok": true,
+   "count": 9,
+   "optional": false
+  },
+  "huggingface_blog": {
+   "name": "Hugging Face",
+   "section": "ai",
+   "ok": true,
+   "count": 100,
+   "optional": false
+  },
+  "hackernews": {
+   "name": "Hacker News",
+   "section": "ai",
+   "ok": true,
+   "count": 102,
+   "optional": false
+  },
+  "arxiv": {
+   "name": "arXiv",
+   "section": "ai",
+   "ok": true,
+   "count": 0,
+   "optional": false
+  },
+  "hf_papers": {
+   "name": "HF Daily Papers",
+   "section": "ai",
+   "ok": true,
+   "count": 35,
+   "optional": false
+  },
+  "reddit_ml": {
+   "name": "r/MachineLearning",
+   "section": "ai",
+   "ok": false,
+   "count": 0,
+   "optional": true,
+   "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?t=day&limit=50"
+  },
+  "nvd": {
+   "name": "NVD",
+   "section": "security",
+   "ok": true,
+   "count": 407,
+   "optional": false
+  },
+  "cisa_kev": {
+   "name": "CISA KEV",
+   "section": "security",
+   "ok": true,
+   "count": 0,
+   "optional": false
+  },
+  "github_advisories": {
+   "name": "GitHub Advisories",
+   "section": "security",
+   "ok": true,
+   "count": 0,
+   "optional": false
+  },
+  "bleepingcomputer": {
+   "name": "BleepingComputer",
+   "section": "security",
+   "ok": true,
+   "count": 15,
+   "optional": false
+  },
+  "thehackernews": {
+   "name": "The Hacker News",
+   "section": "security",
+   "ok": true,
+   "count": 50,
+   "optional": false
+  },
+  "llm": {
+   "name": "LLM summaries",
+   "section": "all",
+   "ok": false,
+   "count": 0,
+   "optional": false,
+   "error": "LLM_PROVIDER is not set (use 'bedrock' or 'groq'), or run with --no-llm"
+  }
+ },
+ "ai": {
+  "overview": "",
+  "top_picks": [
+   "0f1ee0be9447",
+   "5837efec41d7",
+   "594b78570a58",
+   "2439b5d51133",
+   "0c31ac91734c"
+  ],
+  "items": [
+   {
+    "id": "0f1ee0be9447",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "published_at": "2026-12-27T14:50:31Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+     },
+     {
+      "name": "Hacker News",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51074534"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 176
+   },
+   {
+    "id": "5837efec41d7",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "published_at": "2026-12-28T02:32:15Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51080837"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 1331
+   },
+   {
+    "id": "594b78570a58",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "published_at": "2026-12-27T23:05:55Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51079241"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 363
+   },
+   {
+    "id": "2439b5d51133",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "published_at": "2026-12-27T13:29:24Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51073598"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 405
+   },
+   {
+    "id": "0c31ac91734c",
+    "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "published_at": "2026-12-28T01:49:16Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.32252"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51080492"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "research",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 108
+   },
+   {
+    "id": "308ef73869ab",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "published_at": "2026-12-27T19:28:49Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51077249"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 220
+   },
+   {
+    "id": "3ad82c17e831",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "published_at": "2026-12-28T00:19:36Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51079804"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 127
+   },
+   {
+    "id": "d026d5f2b16f",
+    "title": "I'm Exhausted",
+    "url": "https://news.ycombinator.com/item?id=51083345",
+    "published_at": "2026-12-28T07:38:47Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51083345"
+     }
+    ],
+    "snippet": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what. It's",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 161
+   },
+   {
+    "id": "c32f2225fc4d",
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace/",
+    "published_at": "2026-12-28T00:21:13Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://echo.ls/smb1-ace/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51079811"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 81
+   },
+   {
+    "id": "daa9afdc49cb",
+    "title": "Time for Anthropic to Build the Tower",
+    "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+    "published_at": "2026-12-28T03:57:44Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51081568"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 52
+   },
+   {
+    "id": "d8942b519024",
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "published_at": "2026-12-27T22:55:25Z",
+    "section": "ai",
+    "sources": [
+     {
+      "name": "Hacker News",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
+     },
+     {
+      "name": "HN discussion",
+      "url": "https://news.ycombinator.com/item?id=51079145"
+     }
+    ],
+    "snippet": "",
+    "summary": "",
+    "category": "other",
+    "relevance_score": null,
+    "severity": null,
+    "why_it_matters": "",
+    "cve_id": null,
+    "kev": false,
+    "cvss": null,
+    "score": 61
+   }
+  ]
+ },
+ "security": {
+  "overview": "",
+  "top_picks": [
+   "737a57e4663b",
+   "285d3f625b00",
+   "674703975f1a",
+   "40714f7d5baf",
+   "1730c8581517"
+  ],
+  "items": [
+   {
+    "id": "737a57e4663b",
+    "title": "CVE-2026-160603: A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affec…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603",
+    "published_at": "2026-12-28T07:18:29Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603"
+     }
+    ],
+    "snippet": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160603",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "285d3f625b00",
+    "title": "CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, who…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+    "published_at": "2026-12-28T02:19:19Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651"
+     }
+    ],
+    "snippet": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160651",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "674703975f1a",
+    "title": "CVE-2026-138599: Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
+    "published_at": "2026-12-28T02:19:18Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599"
+     }
+    ],
+    "snippet": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-138599",
+    "kev": false,
+    "cvss": 9.8,
+    "score": null
+   },
+   {
+    "id": "40714f7d5baf",
+    "title": "CVE-2026-160317: A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown fun…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+    "published_at": "2026-12-27T22:19:00Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317"
+     }
+    ],
+    "snippet": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160317",
+    "kev": false,
+    "cvss": 10.0,
+    "score": null
+   },
+   {
+    "id": "1730c8581517",
+    "title": "CVE-2026-160691: Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a singl…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160691",
+    "published_at": "2026-12-28T04:18:04Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160691"
+     }
+    ],
+    "snippet": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (f",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160691",
+    "kev": false,
+    "cvss": 9.5,
+    "score": null
+   },
+   {
+    "id": "5b4140280e92",
+    "title": "CVE-2026-160690: Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160690",
+    "published_at": "2026-12-28T04:18:03Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160690"
+     }
+    ],
+    "snippet": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth appli",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160690",
+    "kev": false,
+    "cvss": 9.4,
+    "score": null
+   },
+   {
+    "id": "1ab4345560a0",
+    "title": "CVE-2026-157206: Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL comm…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157206",
+    "published_at": "2026-12-28T05:19:38Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157206"
+     }
+    ],
+    "snippet": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection. This issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-157206",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "d267355bd59e",
+    "title": "CVE-2026-160697: LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160697",
+    "published_at": "2026-12-28T05:19:40Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160697"
+     }
+    ],
+    "snippet": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160697",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "76e00db17185",
+    "title": "CVE-2026-160487: A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_mai…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160487",
+    "published_at": "2026-12-28T03:18:03Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160487"
+     }
+    ],
+    "snippet": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. TRENDnet confirmed that the TEW-632BRP has been EOL since 2012 and that there is ",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160487",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "05e9e4a60f66",
+    "title": "CVE-2026-160694: ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160694",
+    "published_at": "2026-12-28T05:19:40Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160694"
+     }
+    ],
+    "snippet": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsig",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160694",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "ce2dce237389",
+    "title": "CVE-2026-160657: Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handle…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
+    "published_at": "2026-12-28T02:19:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657"
+     }
+    ],
+    "snippet": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute an arbitrary program as the service user.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160657",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "6b7821704b07",
+    "title": "CVE-2026-160675: Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password s…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675",
+    "published_at": "2026-12-28T02:19:24Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can register as root through a self-registration flow issuing server-signed tokens, then call PUT /magic/system/auth/change-password to take over the real root account.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160675",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "b191dac65d7b",
+    "title": "CVE-2026-160639: Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secre…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160639",
+    "published_at": "2026-12-28T00:19:12Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160639"
+     }
+    ],
+    "snippet": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious -kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160639",
+    "kev": false,
+    "cvss": 9.4,
+    "score": null
+   },
+   {
+    "id": "b8aaf10bdcf3",
+    "title": "CVE-2026-160692: Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP addre…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160692",
+    "published_at": "2026-12-28T04:18:04Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160692"
+     }
+    ],
+    "snippet": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP a",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160692",
+    "kev": false,
+    "cvss": 9.0,
+    "score": null
+   },
+   {
+    "id": "694416b2d3d3",
+    "title": "CVE-2026-160320: A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub_14…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160320",
+    "published_at": "2026-12-27T22:19:00Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160320"
+     }
+    ],
+    "snippet": "A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub_140001754 in the library JYWinRing0.sys of the component Kernel-Mode Driver. Executing a manipulation of the argument PhysicalAddress/AlignNumer/AlignSize can lead to improper access controls. It is possible to launch the attack on the local host. The vendor announced early, that they \"aim to",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160320",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "7e05535cb87e",
+    "title": "CVE-2026-160180: A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown func…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160180",
+    "published_at": "2026-12-27T14:19:39Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160180"
+     }
+    ],
+    "snippet": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160180",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "df4fedcf7fbd",
+    "title": "CVE-2026-160551: SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160551",
+    "published_at": "2026-12-27T14:19:40Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160551"
+     }
+    ],
+    "snippet": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/postshare.php to read storage access and secret keys via getPolicyInfo, change the administrator password, rename files,",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160551",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "e7e1ef4c7c6d",
+    "title": "CVE-2026-160555: brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unau…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160555",
+    "published_at": "2026-12-27T14:19:41Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160555"
+     }
+    ],
+    "snippet": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concatenates into os.system() calls, executing commands as the brook-web process.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160555",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "8f38ab8a3282",
+    "title": "CVE-2026-160567: OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allo…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160567",
+    "published_at": "2026-12-27T14:19:44Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160567"
+     }
+    ],
+    "snippet": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invi",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160567",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "5d7bfbbbbd92",
+    "title": "CVE-2026-160176: A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160176",
+    "published_at": "2026-12-27T13:18:01Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160176"
+     }
+    ],
+    "snippet": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160176",
+    "kev": false,
+    "cvss": 9.3,
+    "score": null
+   },
+   {
+    "id": "8a5599808ee1",
+    "title": "CVE-2026-160579: NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that silently res…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160579",
+    "published_at": "2026-12-27T14:19:51Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160579"
+     }
+    ],
+    "snippet": "NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that silently resets an overflowing Security Association IV counter to zero and returns success. Attackers observing TC, TM or AOS links using short IV fields can exploit AES-GCM nonce reuse after about 2^32 frames to recover plaintext relationships and forge authenticated frames.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "critical",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160579",
+    "kev": false,
+    "cvss": 9.1,
+    "score": null
+   },
+   {
+    "id": "a033eb2724d6",
+    "title": "CVE-2026-160695: The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 with…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160695",
+    "published_at": "2026-12-28T05:19:40Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160695"
+     }
+    ],
+    "snippet": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's doma",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160695",
+    "kev": false,
+    "cvss": 8.8,
+    "score": null
+   },
+   {
+    "id": "2caecd00c9d7",
+    "title": "CVE-2026-86559: The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera m…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86559",
+    "published_at": "2026-12-28T04:18:04Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86559"
+     }
+    ],
+    "snippet": "The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera models to access the system.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-86559",
+    "kev": false,
+    "cvss": 8.8,
+    "score": null
+   },
+   {
+    "id": "a36760d42997",
+    "title": "CVE-2026-137692: TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error handler. If a use…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137692",
+    "published_at": "2026-12-28T05:19:36Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137692"
+     }
+    ],
+    "snippet": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error handler. If a user connects to a malicious server, Tera Term may crash, or arbitrary code may be executed.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-137692",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "ba21dd6920de",
+    "title": "CVE-2026-137693: Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability. I…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137693",
+    "published_at": "2026-12-28T05:19:36Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137693"
+     }
+    ],
+    "snippet": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability. If a user connects to a malicious server, the affected product may crash, or arbitrary code may be executed.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-137693",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "575e915b34b8",
+    "title": "CVE-2026-157205: Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows Directory Index…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157205",
+    "published_at": "2026-12-28T05:19:38Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157205"
+     }
+    ],
+    "snippet": "Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows Directory Indexing. This issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-157205",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "a1eb238a872c",
+    "title": "CVE-2026-160687: Geode Server (geode-sdk/server) 0.1.0 before 0.61.4 does not effectively rate-limit the POST /v1/login/github…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160687",
+    "published_at": "2026-12-28T04:18:03Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160687"
+     }
+    ],
+    "snippet": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.4 does not effectively rate-limit the POST /v1/login/github/poll endpoint. The last poll time is recorded inside a database transaction that is rolled back whenever GitHub responds with authorization_pending or slow_down, the interval check and update are not atomic, and slow_down responses are ignored. A remote unauthenticated attacker can poll a ",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160687",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "4d786ab2fcaf",
+    "title": "CVE-2026-158844: A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a vali…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158844",
+    "published_at": "2026-12-28T04:18:01Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158844"
+     }
+    ],
+    "snippet": "A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a valid login session on the affected product may be able to remove the restrictions set by an administrator on the user's own account. As a result, the user may view or edit pages restricted by the administrator.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-158844",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "50601e34b65d",
+    "title": "CVE-2026-160653: go-libp2p 0.42.0 before 0.54.0 contains a resource limit bypass in the WebTransport listener httpHandler that…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160653",
+    "published_at": "2026-12-28T02:19:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160653"
+     }
+    ],
+    "snippet": "go-libp2p 0.42.0 before 0.54.0 contains a resource limit bypass in the WebTransport listener httpHandler that releases connection scopes on failed requests without verifying ownership. Unauthenticated remote attackers can send failing requests to /.well-known/libp2p-webtransport on open QUIC connections, resetting connection limits to hold unbounded connections and exhaust node resources.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160653",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "33ee8fb5deb3",
+    "title": "CVE-2026-160659: RustFS 1.0.5 before 1.1.0-preview.1 contains a stored cross-site scripting vulnerability in the Console PDF p…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160659",
+    "published_at": "2026-12-28T02:19:21Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160659"
+     }
+    ],
+    "snippet": "RustFS 1.0.5 before 1.1.0-preview.1 contains a stored cross-site scripting vulnerability in the Console PDF preview caused by a time-of-check time-of-use race between the ContentType check and the unsandboxed iframe load. Authenticated attackers with object write access can replace a previewed PDF object with active HTML after the type check, executing script in the Console session of users openin",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160659",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "ea1dd26879d7",
+    "title": "CVE-2026-160660: Etherpad before 3.3.22 on Windows contains a path traversal vulnerability in sanitizeRoot() that allows unaut…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160660",
+    "published_at": "2026-12-28T02:19:21Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160660"
+     }
+    ],
+    "snippet": "Etherpad before 3.3.22 on Windows contains a path traversal vulnerability in sanitizeRoot() that allows unauthenticated attackers to read files by supplying drive-relative pathnames that bypass absolute path and '..' checks. Attackers can send encoded drive-relative paths to the /static/ handler, which minify() resolves outside the install directory, to read arbitrary files including settings.json",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160660",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "6595cb44671e",
+    "title": "CVE-2026-160665: Magic before 24.5.19 contains an uncontrolled recursion vulnerability in Node.Clone() that allows unauthentic…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160665",
+    "published_at": "2026-12-28T02:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160665"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in Node.Clone() that allows unauthenticated attackers to crash the backend by cloning a node whose value is itself. Attackers can submit a short Hyperlambda program using [reference] and [set-value] to sandbox endpoints, triggering an uncatchable stack overflow that terminates the Magic process.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160665",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "1833c10dcb8c",
+    "title": "CVE-2026-160666: Magic before 24.5.19 contains an insufficient session expiration vulnerability in the refresh-ticket endpoint…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160666",
+    "published_at": "2026-12-28T02:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160666"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an insufficient session expiration vulnerability in the refresh-ticket endpoint that allows users to renew tokens without database validation. Attackers with revoked roles, deleted accounts, or password-reset tokens can repeatedly renew unexpired JWTs to retain privileges, including root, indefinitely.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160666",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "4c2772984de2",
+    "title": "CVE-2026-160668: Magic before 24.5.19 contains a memory allocation with excessive size value vulnerability in the [format] slo…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160668",
+    "published_at": "2026-12-28T02:19:23Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160668"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains a memory allocation with excessive size value vulnerability in the [format] slot that allows unauthenticated attackers to exhaust memory by supplying unbounded format width or precision. Attackers can submit a short program with patterns like {0:D150000000} to sandbox endpoints, causing gigabyte allocations that crash the Magic backend.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160668",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "43abef474fda",
+    "title": "CVE-2026-160669: Magic before 24.5.19 contains an inefficient algorithmic complexity vulnerability in the [html2lambda] and [h…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160669",
+    "published_at": "2026-12-28T02:19:23Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160669"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an inefficient algorithmic complexity vulnerability in the [html2lambda] and [html2markdown] slots that allows unauthenticated attackers to exhaust CPU by submitting deeply nested HTML. Attackers can send a short program to sandbox endpoints that builds tens of thousands of nested tags parsed by HtmlDocument.LoadHtml() before HtmlDepth.Ensure() runs, keeping cores bus",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160669",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "79853ff4ee3d",
+    "title": "CVE-2026-160672: Magic before 24.5.19 contains a credential disclosure vulnerability that allows sandboxed Hyperlambda to set…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160672",
+    "published_at": "2026-12-28T02:19:23Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160672"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains a credential disclosure vulnerability that allows sandboxed Hyperlambda to set arbitrary response headers through the response.headers.set slot in SetHeader.cs. Remote attackers can post a form to a public sandbox endpoint to plant Report-To and NEL policies in an administrator's Chromium-based browser. The browser then reports later request URLs to the attacker, expo",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160672",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "7b12d0adcf8c",
+    "title": "CVE-2026-160677: Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the [apply] slot, where Transform()…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160677",
+    "published_at": "2026-12-28T02:19:24Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160677"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the [apply] slot, where Transform() in Apply.cs recurses into template children without any depth limit. Unauthenticated attackers can send an [apply] argument containing its own placeholder to public sandbox endpoints, causing endless expansion and a stack overflow that crashes the server.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160677",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "47995ab5d82d",
+    "title": "CVE-2026-160678: Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the [or] and [and] slots that allows…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160678",
+    "published_at": "2026-12-28T02:19:25Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160678"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the [or] and [and] slots that allows unauthenticated attackers to crash the server by bypassing execution depth limits. Attackers can submit a short Hyperlambda program to public sandbox endpoints that copies tens of thousands of nested nodes, causing a stack overflow that terminates the process.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160678",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "dd8dcb521f58",
+    "title": "CVE-2026-160679: Magic before 24.5.19 contains an uncontrolled recursion vulnerability in lambda expression evaluation that al…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160679",
+    "published_at": "2026-12-28T02:19:25Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160679"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in lambda expression evaluation that allows unauthenticated attackers to crash the server by chaining unlimited iterators. Attackers can submit a short Hyperlambda program to public sandbox endpoints that builds expressions with hundreds of thousands of iterators, causing a stack overflow that terminates the process.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160679",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "a831a03fd9f6",
+    "title": "CVE-2026-160680: Magic before 24.5.19 contains an infinite loop vulnerability in the [validators.default] slot that allows una…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160680",
+    "published_at": "2026-12-28T02:19:25Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160680"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an infinite loop vulnerability in the [validators.default] slot that allows unauthenticated attackers to exhaust server processors by targeting a ** descendants expression. Attackers can send requests to public dashboard-generated sandbox endpoints so added default nodes are re-enumerated endlessly, consuming all processors until the server restarts.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160680",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "3137e7c52477",
+    "title": "CVE-2026-160681: Magic before 24.5.19 contains an inefficient algorithmic complexity vulnerability in the ** and ! expression…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160681",
+    "published_at": "2026-12-28T02:19:25Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160681"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an inefficient algorithmic complexity vulnerability in the ** and ! expression iterators, where AllDescendants() in Iterator.cs returns duplicate descendants. Unauthenticated attackers can submit short Hyperlambda expressions chaining several ** iterators to public sandbox endpoints, causing exponential CPU consumption that makes the server unresponsive.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160681",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "7350d3165c87",
+    "title": "CVE-2026-160682: Magic before 24.5.19 contains an allocation of resources without limits vulnerability in the JSON request han…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160682",
+    "published_at": "2026-12-28T02:19:25Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160682"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an allocation of resources without limits vulnerability in the JSON request handler in RequestHandlers.cs that parses entire request bodies before authentication. Unauthenticated attackers can send POST requests with large JSON arrays of small values to any dynamic endpoint, exhausting memory and making the server unavailable.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160682",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "64bca588667f",
+    "title": "CVE-2026-160684: Magic before 24.5.19 contains an infinite loop vulnerability in the [yield] slot that allows unauthenticated…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160684",
+    "published_at": "2026-12-28T02:19:26Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160684"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an infinite loop vulnerability in the [yield] slot that allows unauthenticated attackers to exhaust resources by supplying self-referencing expressions. Attackers can return a [yield] node whose expression points at a list containing itself through public sandbox endpoints, causing ReturnNodes.cs to consume CPU and memory endlessly.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160684",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "1b2df017e17f",
+    "title": "CVE-2026-160656: Dromara Warm-Flow 1.8.6 before 2.1.2 contains an expression language injection vulnerability in SpelHelper.pa…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160656",
+    "published_at": "2026-12-28T02:19:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160656"
+     }
+    ],
+    "snippet": "Dromara Warm-Flow 1.8.6 before 2.1.2 contains an expression language injection vulnerability in SpelHelper.parseExpression() that allows attackers to bypass the SpEL sandbox through a BeanFactoryResolver. Attackers who can save flow definitions via the save-json endpoint can inject SpEL into listenerPath, skipCondition or permissionFlag to invoke beans like JdbcTemplate, executing SQL or code.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160656",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "d735e6a2c571",
+    "title": "CVE-2026-160658: PegaProx before 1.6.0 contains an authorization bypass vulnerability in update_vm_config_api() and the cdrom…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160658",
+    "published_at": "2026-12-28T02:19:21Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160658"
+     }
+    ],
+    "snippet": "PegaProx before 1.6.0 contains an authorization bypass vulnerability in update_vm_config_api() and the cdrom route that allows authenticated users to access foreign guest disks by naming other guests' volumes in drive values. Attackers with vm.config on one guest can attach, import-from, mount, or load as CD-ROM another tenant's disk volume to read and modify that guest's disk.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160658",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "ab73b5ef022b",
+    "title": "CVE-2026-160662: Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that all…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160662",
+    "published_at": "2026-12-28T02:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160662"
+     }
+    ],
+    "snippet": "Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160662",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "b7d7466e651a",
+    "title": "CVE-2026-160663: Magic before 24.5.19 contains a path traversal vulnerability in the HTTP client slots that allows authenticat…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160663",
+    "published_at": "2026-12-28T02:19:22Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160663"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains a path traversal vulnerability in the HTTP client slots that allows authenticated users to reach unauthorized upstream API operations by injecting dot segments into path parameters. Attackers can send values like ../admin/customers to imported OpenAPI endpoints, making the server call other upstream operations with the configured API key to read, change, or delete dat",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160663",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "c3adedcf2682",
+    "title": "CVE-2026-160676: The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allow…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160676",
+    "published_at": "2026-12-28T02:19:24Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160676"
+     }
+    ],
+    "snippet": "The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows authenticated users to bypass interceptor.hl role checks by executing endpoint files directly. Attackers can list and invoke endpoints under magic/modules/ that interceptors restrict to other roles, reading or modifying the protected data.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160676",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "c598681429bb",
+    "title": "CVE-2026-160635: facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that al…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160635",
+    "published_at": "2026-12-28T00:19:11Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160635"
+     }
+    ],
+    "snippet": "facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&action=edit profile update request to processPost.php to inherit capabilities such as manage_users or",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160635",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "4495f4eccfcd",
+    "title": "CVE-2026-160625: Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command tha…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160625",
+    "published_at": "2026-12-28T00:19:09Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160625"
+     }
+    ],
+    "snippet": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160625",
+    "kev": false,
+    "cvss": 8.7,
+    "score": null
+   },
+   {
+    "id": "b35549136e5f",
+    "title": "CVE-2026-160654: Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in Expre…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654",
+    "published_at": "2026-12-28T02:19:20Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654"
+     }
+    ],
+    "snippet": "Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160654",
+    "kev": false,
+    "cvss": 8.5,
+    "score": null
+   },
+   {
+    "id": "0c0b6d144adf",
+    "title": "CVE-2026-160661: TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backf…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160661",
+    "published_at": "2026-12-28T02:19:21Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160661"
+     }
+    ],
+    "snippet": "TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skips admin-created accounts, letting the OIDC login guard link SSO identities by email. Authenticated members who changed their email to a colleague's before upgrading can capture the colleague's next SSO login, read their data, and potentially gain admin privileges.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160661",
+    "kev": false,
+    "cvss": 8.5,
+    "score": null
+   },
+   {
+    "id": "bc2f68aa9318",
+    "title": "CVE-2026-160464: A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an un…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160464",
+    "published_at": "2026-12-28T00:19:08Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160464"
+     }
+    ],
+    "snippet": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for att",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160464",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "82887859e085",
+    "title": "CVE-2026-160628: pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160628",
+    "published_at": "2026-12-28T00:19:10Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160628"
+     }
+    ],
+    "snippet": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160628",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "3f61537b84ab",
+    "title": "CVE-2026-160673: Magic through 24.5.19 contains a cross-site scripting vulnerability in the dashboard because oidcAuthorizeUrl…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160673",
+    "published_at": "2026-12-28T02:19:24Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160673"
+     }
+    ],
+    "snippet": "Magic through 24.5.19 contains a cross-site scripting vulnerability in the dashboard because oidcAuthorizeUrl() in oidc.ts builds sign-in addresses from OpenID provider URLs without scheme validation. Attackers can lure administrators to a ?backend= link pointing to a malicious backend returning a javascript: provider URL, running script that reads stored backend tokens.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160673",
+    "kev": false,
+    "cvss": 8.4,
+    "score": null
+   },
+   {
+    "id": "cfd6fccdd779",
+    "title": "CVE-2026-160674: The Magic Cloud OAuth module before 1.0.1 contains a cross-site scripting and open redirect vulnerability in…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160674",
+    "published_at": "2026-12-28T02:19:24Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160674"
+     }
+    ],
+    "snippet": "The Magic Cloud OAuth module before 1.0.1 contains a cross-site scripting and open redirect vulnerability in authorize.get.hl that serves the consent page without validating redirect_uri when client_id is absent. Attackers can send a link with a javascript: redirect_uri so a victim clicking Deny runs script in the Magic server origin or is redirected to attacker sites.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160674",
+    "kev": false,
+    "cvss": 8.4,
+    "score": null
+   },
+   {
+    "id": "b4fd2f96b4ee",
+    "title": "CVE-2026-160325: A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325",
+    "published_at": "2026-12-27T23:18:03Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325"
+     }
+    ],
+    "snippet": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin of the component tRPC Procedures. Such manipulation of the argument name/roles/display_name/value leads to os command injection. It is possible to launch the attack remotely. The explo",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160325",
+    "kev": false,
+    "cvss": 8.6,
+    "score": null
+   },
+   {
+    "id": "47caec156f74",
+    "title": "CVE-2026-160465: A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affect…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160465",
+    "published_at": "2026-12-28T00:19:08Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160465"
+     }
+    ],
+    "snippet": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used fo",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160465",
+    "kev": false,
+    "cvss": 8.5,
+    "score": null
+   },
+   {
+    "id": "c5f1313a1ec6",
+    "title": "CVE-2026-145753: Pexip Infinity before 42.1 is affected by improper neutralization of input when rendering chat messages in th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145753",
+    "published_at": "2026-12-28T02:19:18Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145753"
+     }
+    ],
+    "snippet": "Pexip Infinity before 42.1 is affected by improper neutralization of input when rendering chat messages in the legacy webapp2 client, allowing another meeting participant to execute code within another participant’s browser.",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-145753",
+    "kev": false,
+    "cvss": 8.3,
+    "score": null
+   },
+   {
+    "id": "38fca1db8c0f",
+    "title": "CVE-2026-160667: Magic before 24.5.19 contains an insufficiently protected credentials vulnerability in the mail plugin helper…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160667",
+    "published_at": "2026-12-28T02:19:23Z",
+    "section": "security",
+    "sources": [
+     {
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160667"
+     }
+    ],
+    "snippet": "Magic before 24.5.19 contains an insufficiently protected credentials vulnerability in the mail plugin helpers that allows sandboxed users to leak configured mail credentials via empty server override fields. Users permitted mail.smtp.send or mail.pop3.fetch can supply a [server] override with an attacker-controlled host and empty username and password nodes, causing authentication to the attacker",
+    "summary": "",
+    "category": "vulnerability",
+    "relevance_score": null,
+    "severity": "high",
+    "why_it_matters": "",
+    "cve_id": "CVE-2026-160667",
+    "kev": false,
+    "cvss": 8.3,
+    "score": null
+   }
+  ]
+ }
+}
